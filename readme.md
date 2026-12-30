@@ -25,7 +25,7 @@ Este sistema implementa el modelo **MAPE-K** para el monitoreo y control de la t
 - Si se detecta una anomalía, se envían los datos al **ejecutor**.  
 
 ### 4. Ejecución  
-- El ejecutor realiza una consulta a **OpenAPI** para obtener recomendaciones sobre cómo mantener la temperatura en un rango óptimo.  
+- El ejecutor realiza una consulta a **OpenAI** para obtener recomendaciones sobre cómo mantener la temperatura en un rango óptimo.  
 - Un caso hipotético sería la conservación de vacunas en condiciones ideales.  
 
 
